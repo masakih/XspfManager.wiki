@@ -1,5 +1,5 @@
 Welcome to the XspfManager wiki!
 
-*XspfManager* manage XSPF file create by "XspfQT":http://wiki.github.com/masakih/xspfqt/.
+*XspfManager* manage XSPF file created by "XspfQT":http://wiki.github.com/masakih/xspfqt/.
 
 [[Screenshot]]
