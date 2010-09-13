@@ -1,1 +1,3 @@
 Welcome to the XspfManager wiki!
+
+[[Screenshot]]
