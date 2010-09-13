@@ -1,5 +1,8 @@
 Welcome to the XspfManager wiki!
 
+XspfManager main trunk move to "SourceForgeJP":http://sourceforge.jp/projects/xspfmanager.
+
+
 *XspfManager* manage "XSPF":http://www.xspf.org/ file created by "XspfQT":http://wiki.github.com/masakih/xspfqt/.
 
 [[Screenshot]]
