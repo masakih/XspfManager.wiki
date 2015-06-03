@@ -2,7 +2,7 @@ Welcome to the XspfManager wiki!
 
 XspfManager main trunk move to "OSDN":http://osdn.jp/projects/xspfmanager.
 
-XspfManager の開発はOSDNに移行しました。
+XspfManager の開発はOSDNに移行しました。"てすと": http://osdn.jp/projects/xspfmanager.
 
 *XspfManager* manage "XSPF":http://www.xspf.org/ file created by "XspfQT":http://wiki.github.com/masakih/xspfqt/.
 
