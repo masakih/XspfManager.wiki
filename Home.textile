@@ -6,7 +6,4 @@ XspfManager の開発はOSDNに移行しました。
 
 *XspfManager* manage "XSPF":http://www.xspf.org/ file created by "XspfQT":http://wiki.github.com/masakih/xspfqt/.
 
-"日本語":http://osdn.jp/projects/xspfmanager. だとリンクがおかしいので...
-
-
 [[Screenshot]]
